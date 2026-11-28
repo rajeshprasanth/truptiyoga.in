@@ -328,7 +328,7 @@ main += """
             </article>
             <div class="contact-social">
               <a href="https://www.facebook.com/Truptiyogain-1676093939148452/" target="_blank" rel="noopener" aria-label="Facebook"><img class="social-img" src="assets/img/social/facebook.jpg" alt="Facebook" width="44" height="44"></a>
-              <a href="https://www.instagram.com/truptiyoga.in/profilecard/?igsh=MXFwMzd0Mjl0b3k1cw==" target="_blank" rel="noopener" aria-label="Instagram"><img class="social-img" src="assets/img/social/instagram.jpg" alt="Instagram" width="44" height="44"></a>
+              <a href="https://www.instagram.com/truptiyoga.in" target="_blank" rel="noopener" aria-label="Instagram"><img class="social-img" src="assets/img/social/instagram.jpg" alt="Instagram" width="44" height="44"></a>
               <a href="https://youtube.com/channel/UCzvp51ODq6W5MI6fbsEOo-w" target="_blank" rel="noopener" aria-label="YouTube"><img class="social-img" src="assets/img/social/youtube.jpg" alt="YouTube" width="44" height="44"></a>
               <a href="https://wa.me/+919025812951" target="_blank" rel="noopener" aria-label="WhatsApp"><img class="social-img" src="assets/img/social/whatsapp.jpg" alt="WhatsApp" width="44" height="44"></a>
             </div>

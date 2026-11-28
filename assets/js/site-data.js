@@ -16,7 +16,7 @@ window.TRUPTI_DATA = {
     email: "truptiyoga.in@gmail.com",
     social: {
       facebook: "https://www.facebook.com/Truptiyogain-1676093939148452/",
-      instagram: "https://www.instagram.com/truptiyoga.in/profilecard/?igsh=MXFwMzd0Mjl0b3k1cw==",
+      instagram: "https://www.instagram.com/truptiyoga.in",
       youtube: "https://youtube.com/channel/UCzvp51ODq6W5MI6fbsEOo-w",
       whatsapp: "https://wa.me/+919025812951"
     }
